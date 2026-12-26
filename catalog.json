@@ -1,0 +1,19 @@
+{
+  "source_sha": "6f2aef13e5d1c9a573dbf62b6fb4cacfe61e659a",
+  "format": "Markdown instructions",
+  "runtime_included": false,
+  "roles": [
+    {
+      "id": "planner",
+      "path": "upstream/AG-UI/agents/planner/skill.md"
+    },
+    {
+      "id": "coder",
+      "path": "upstream/AG-UI/agents/coder/skill.md"
+    },
+    {
+      "id": "reviewer",
+      "path": "upstream/AG-UI/agents/reviewer/skill.md"
+    }
+  ]
+}
